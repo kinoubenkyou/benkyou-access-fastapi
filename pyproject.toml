@@ -1,0 +1,6 @@
+[project]
+name = "benkyou-access-fastapi"
+version = "0.1.0"
+description = "Benkyou service for access by fastapi"
+readme = "README.md"
+dependencies = []

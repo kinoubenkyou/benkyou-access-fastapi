@@ -1,0 +1,6 @@
+# development
+
+## dependencies
+
+- python
+- uv
